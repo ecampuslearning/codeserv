@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../creativehub-development-projects/creativeclouds"
+		}
+	],
+	"settings": {
+		"githubPullRequests.showPullRequestNumberInTree": true,
+		"terminal.integrated.enableImages": true,
+		"workbench.colorCustomizations": {}
+	}
+}

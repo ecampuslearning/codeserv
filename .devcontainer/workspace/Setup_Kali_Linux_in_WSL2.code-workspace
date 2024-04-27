@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "\\\\wsl.localhost\\kali-linux\\root\\Setup_Kali_Linux_in_WSL2"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
